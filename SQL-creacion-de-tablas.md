@@ -31,6 +31,7 @@ CREATE TABLE IF NOT EXISTS seguros (
     -- Campo para Seguro de Vehículo
     marca VARCHAR(50)
 );
+```
 
 --- 
 ## Inserción de Datos Iniciales de Asegurados
