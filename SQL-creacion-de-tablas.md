@@ -35,7 +35,7 @@ CREATE TABLE IF NOT EXISTS seguros (
 
 --- 
 ## Inserción de Datos Iniciales de Asegurados
-
+```sql
 -- Datos predeterminados de asegurados
 INSERT INTO asegurados (identificacion, nombre, correo_electronico) 
 VALUES 
