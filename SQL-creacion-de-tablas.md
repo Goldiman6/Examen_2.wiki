@@ -32,6 +32,7 @@ CREATE TABLE IF NOT EXISTS seguros (
     marca VARCHAR(50)
 );
 
+--- 
 ## Inserción de Datos Iniciales de Asegurados
 
 -- Datos predeterminados de asegurados
